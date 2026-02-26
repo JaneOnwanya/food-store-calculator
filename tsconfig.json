@@ -14,5 +14,5 @@
     "declarationMap": true,
     "sourceMap": true
   },
-  "include": ["app/src/**/*", "tests/**/*"]
+  "include": ["src/**/*", "tests/**/*"]
 }
